@@ -1,0 +1,74 @@
+.navbar {
+  background-color: #333;
+  padding: 15px 20px;
+  color: #fff;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+}
+
+.navbar-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 100%;
+  text-align: center;
+  transition: max-height 0.3s ease-in-out;
+  max-height: 0;
+  overflow: hidden;
+}
+
+.navbar-links.active {
+  max-height: 300px; /* Adjust the value based on your content */
+}
+
+.navbar-links a {
+  padding: 10px 0;
+  color: #fff;
+  text-decoration: none;
+  display: block;
+}
+
+.navbar-toggle {
+  cursor: pointer;
+  display: none;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    position: absolute;
+    top: 70px; /* Adjust the value based on your navbar height */
+    left: 0;
+    right: 0;
+    background-color: #333;
+    z-index: 1;
+    padding: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+  }
+
+  .navbar-links.active {
+    max-height: 1000px; /* A large value to accommodate all links */
+  }
+
+  .navbar-links a {
+    padding: 10px 20px;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+}

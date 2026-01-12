@@ -1,0 +1,69 @@
+@media (max-width: 600px) {
+    .about{
+        display: flex;
+        flex-direction: column;
+        background-color: #142d4c;
+        justify-content: center;
+        align-items: center;
+        height: fit-content;
+        
+    }
+    .about-self{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .skills_main{
+        display: flex;
+        flex-direction: column;
+        height: fit-content;
+        justify-content: center;
+        align-items: center;
+        ;
+        
+        
+    }
+    .about_image{
+        width: 200px;
+        height: 200px;
+        margin-bottom: 10px;
+    }
+
+    .about1{
+       width: fit-content;
+       background-color: #142d4c;   
+    }
+    .about-self{
+        width: 350px;
+    }
+
+    .landing_page{
+        display: flex;
+        flex-direction: column-reverse;
+        margin-top: 20px;
+        
+    }
+    .landing_image{
+        width: 350px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    .items{
+        display: none;
+    }
+    .navbar{
+        margin-bottom: -20px;
+        padding-top: 8px;
+    }
+    .name{
+        font-size: medium;
+    }
+    .app{
+        overflow-x: hidden;
+    }
+
+
+}
+
+
